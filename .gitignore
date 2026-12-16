@@ -221,3 +221,21 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Data: not versioning, remain on OneDrive
+data/
+*.h5
+*.hdf5
+*.zarr/
+*.npy
+*.npz
+*.dm4
+*.emd
+*.mib
+*.raw
+
+# Big Outputs
+checkpoints/
+*.pt
+*.pth
+results/
