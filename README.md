@@ -1,8 +1,8 @@
 # ARM_hackathon — 4D-STEM segmentation with validated uncertainty
 
-Repository of the ARM_hackathon group, participating in the ML for Electron Microscopy Hackathon, 3rd edition (December 2026).
+Repository of the ARM_hackathon group, participating in the ML for Electron Microscopy Hackathon, 3rd edition.
 
-Authors: Ansari Reza, Cicconardi Andrea, Lizzano Mattia
+Authors: Cicconardi Andrea, Lizzano Mattia, Ansari Reza
 
 Data: scanning precession electron diffraction (4D-STEM / SPED) of an Sb₂Se₃ lamella, three areas (1a, 1b, 1c).
 
