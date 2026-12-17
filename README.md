@@ -136,17 +136,16 @@ The steps are:
 6. validation of the mixing fractions;
 7. mixing fractions on the real data.
 
-## Limitations (honestly)
+## Limitations
 
 - **No ground truth on real data.** The checks there are physical consistency: grains pure inside, smooth changes across boundaries.
 - **Simplified simulations.** The `synth` benchmark has 3 pattern types and about 100× lower dose than the real data.
-- **Calibration doesn't find merged regions.** The calibrated P(label correct) is honest on average but separates right from wrong labels only weakly (AUROC 0.56–0.76). When two regions are merged into one cluster, no per-pixel signal can see it; an ensemble of models (not done) would address this.
 - **Gradients inside a grain look like mixtures.** Continuous changes such as bending or thickness are read as mixing by linear unmixing.
 - **Missing comparison with ASTAR.** The standard orientation mapping (template matching with its reliability index) has not been compared yet.
 
 ## Related work
 
 - A. Bridger et al., *npj Comput. Mater.* 9 (2023): VAE + latent-space clustering for domain mapping in scanning electron nanobeam diffraction.
-- Rotationally invariant VAEs for 4D-STEM, *npj Comput. Mater.* 7 (2021), doi:10.1038/s41524-021-00527-3.
-- Nanocrystal segmentation in SPED data, virtual dark field vs NMF unmixing of overlapping crystals, *J. Microsc.* 279, 158 (2020).
-- Unsupervised machine learning applied to SPED data, *Adv. Struct. Chem. Imaging* 5 (2019), doi:10.1186/s40679-019-0063-3.
+- Oxley, M.P., Ziatdinov, M., Dyck, O. et al. Probing atomic-scale symmetry breaking by rotationally invariant machine learning of multidimensional electron scattering. npj Comput Mater 7, 65 (2021). https://doi.org/10.1038/s41524-021-00527-3
+- BERGH, T., JOHNSTONE, D.N., CROUT, P., HØGÅS, S., MIDGLEY, P.A., HOLMESTAD, R., VULLUM, P.E. and HELVOORT, A.T.J.V. (2020), Nanocrystal segmentation in scanning precession electron diffraction data. Journal of Microscopy, 279: 158-167. https://doi.org/10.1111/jmi.12850.
+- Martineau, B.H., Johnstone, D.N., van Helvoort, A.T.J. et al. Unsupervised machine learning applied to scanning precession electron diffraction data. Adv Struct Chem Imag 5, 3 (2019). https://doi.org/10.1186/s40679-019-0063-3
