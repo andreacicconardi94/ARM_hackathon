@@ -239,3 +239,12 @@ checkpoints/
 *.pt
 *.pth
 results/
+
+# Microscopy data and project outputs (not versioned, several GB)
+*.hspy
+*.app5
+*.pkl
+Data*/
+Simulated Data/
+Results/
+_to_delete*/
