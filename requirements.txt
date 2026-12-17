@@ -1,0 +1,8 @@
+numpy>=1.24
+scipy>=1.10
+scikit-learn>=1.3
+matplotlib>=3.7
+h5py>=3.8
+torch>=2.0          # vae.py, nmf_real.py --nmfvae
+hyperspy>=2.0       # optional: preprocess.py reads .app5/.mib/.emd through it; .hspy works without
+dask                # used by simulation/Generation_fixed.py (with hyperspy)
